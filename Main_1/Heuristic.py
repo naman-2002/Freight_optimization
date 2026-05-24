@@ -14,7 +14,7 @@ TL_MIN = 18000  # lbs
 TL_TARGET = 35000  # lbs
 TL_MAX = 45000  # lbs
 MAX_STOPS = 4
-WINDOW_SIZE = 7
+WINDOW_SIZE = 5
 MAX_DISTANCE_KM = 250  # km
 
 final_clustered_df = pd.read_csv("Output_Data\\final_clustered_deliveries.csv")
