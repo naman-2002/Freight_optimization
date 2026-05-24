@@ -11,7 +11,7 @@ from distance_matrix import d_mat
 
 # Constants
 TL_MIN = 18000  # lbs
-TL_TARGET = 30000
+TL_TARGET = 35000  # lbs
 TL_MAX = 45000  # lbs
 MAX_STOPS = 4
 WINDOW_SIZE = 7
